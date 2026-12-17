@@ -3,7 +3,7 @@ def calculate_total(price:float, quantity:int) -> float:
         raise ValueError("Price cannot be negative")
     if quantity < 0:
         raise ValueError("Quantity cannot be negative")
-    return price * quantity
+    return price + quantity
 
 def apply_discount(total:float, discount_percentage:float) -> float:
     if total < 0:
